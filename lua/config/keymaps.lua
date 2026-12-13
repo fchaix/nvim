@@ -32,7 +32,8 @@ map("n", "<leader>bp", "<cmd>bprevious<CR>", { desc = "Previous buffer" })
 map("n", "<C-h>", "<C-w>h", { desc = "Focus left split" })
 map("n", "<C-j>", "<C-w>j", { desc = "Focus lower split" })
 map("n", "<C-k>", "<C-w>k", { desc = "Focus upper split" })
-map("n", "<C-l>", "<C-w>l", { desc = "Focus right split" })
+-- 0.13 : CTRL-L est réservé au multicursor (valider/quitter, :help multicursor).
+-- Navigation à droite : <C-w>l (défaut).
 
 map("n", "<leader>sv", "<cmd>vsplit<CR>", { desc = "Vertical split" })
 map("n", "<leader>sh", "<cmd>split<CR>", { desc = "Horizontal split" })
